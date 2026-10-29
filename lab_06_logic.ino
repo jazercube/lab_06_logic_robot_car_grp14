@@ -21,8 +21,7 @@ const int pinR_Sensor = A3;      //pin A3: right sensor
 
 const int pinL_PWM = 9;          //pin D9: left motor speed
 const int pinL_DIR = 10;         //pin D10: left motor direction
-//rfrf4rfref
-//poooooo
+
 const int pinR_PWM = 11;         //pin D11: right motor speed
 const int pinR_DIR = 12;         //pin D12: right motor direction
 
