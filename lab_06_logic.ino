@@ -8,7 +8,7 @@
   Group Member 2 (name & SID):
   
   testing changes, testing round 2, testing round 3 for vscode pulling from this repo,
-  testing round 4 for the new testing branch, testing round 5
+  testing round 4 for the new testing branch, testing round 5B
 */
 
 // assign meaningful names to those pins that will be used
