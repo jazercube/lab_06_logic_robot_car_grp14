@@ -11,11 +11,12 @@
   testing round 4 for the new testing branch, testing round 5B2,
   testing round 6 for failed testing round 5B2
   testing round 7 for locking in pull req...
+
 */
 
 // assign meaningful names to those pins that will be used
 
-const int pinL_Sensor = A5;      //pin A5: left sensor //this sensor is on the left side of the arduino
+const int pinL_Sensor = A5;      //pin A5: left sensor //thi  s sensor is on the left side of the arduino
 const int pinB_Sensor = A4;      //pin A4: bumper sensor
 const int pinR_Sensor = A3;      //pin A3: right sensor //this sensor is on the right side of the arduino
 
