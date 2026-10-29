@@ -66,14 +66,14 @@ void loop() {
   
   // car stops at the start position when bumper sensor no trigger
   if ( bumperSensor && countBumper == 0 ) {
-    analogWrite(pinL_PWM, ???); //0
-    analogWrite(pinR_PWM, ???);//0
+    analogWrite(pinL_PWM, 0); //0
+    analogWrite(pinR_PWM, 0);//0
   }
 
   // bumper sensor is triggered at the start position for the 1st time
   else if ( !bumperSensor && countBumper == 0) {
-    analogWrite(pinL_PWM, ???);//200
-    analogWrite(pinR_PWM, ???);
+    analogWrite(pinL_PWM, 200);//200
+    analogWrite(pinR_PWM, 200);
     countBumper = countBumper + 1;
     delay(350);     //to let the car leave the start position with no miscount - or else the double 0 in the next if 
     //statement will be TRUE and the car will go to the left immediately 
@@ -83,17 +83,17 @@ void loop() {
   else if ( bumperSensor && countBumper == 1) 
   { 
     if ( !leftSensor && !rightSensor ) {
-        analogWrite(pinL_PWM, ???);//200
-        analogWrite(pinR_PWM, ???);//200
-        digitalWrite(pinL_DIR, ???);//0 
-        digitalWrite(pinR_DIR, ???);//1
+        analogWrite(pinL_PWM, 200);//200
+        analogWrite(pinR_PWM, 200);//200
+        digitalWrite(pinL_DIR, 0);//0 
+        digitalWrite(pinR_DIR, 1);//1
       }
     
     if ( !leftSensor && rightSensor ) {
-        analogWrite(pinL_PWM, ???);//200
-        analogWrite(pinR_PWM, ???);//200
-        digitalWrite(pinL_DIR, ???);//0 - might make this 1 asw, but make the left speed highrt and right speed lower
-        digitalWrite(pinR_DIR, ???);  //1
+        analogWrite(pinL_PWM, 200);//200
+        analogWrite(pinR_PWM, 200);//200
+        digitalWrite(pinL_DIR, 0);//0 - might make this 1 asw, but make the left speed highrt and right speed lower
+        digitalWrite(pinR_DIR, 1);  //1
       }
     
     if ( leftSensor && !rightSensor ) {
