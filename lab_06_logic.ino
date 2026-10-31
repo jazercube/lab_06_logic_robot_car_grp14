@@ -6,23 +6,19 @@
   Group No. (number of your project box): 94
   Group Member 1 (name & SID): JAI, Joel James 21375587
   Group Member 2 (name & SID):
-  
-  testing changes, testing round 2, testing round 3 for vscode pulling from this repo,
-  testing round 4 for the new testing branch, testing round 5B2,
-  testing round 6 for failed testing round 5B2
-  testing round 7 for locking in pull req...
+
 */
 
 // assign meaningful names to those pins that will be used
 
-const int pinL_Sensor = A5;      //pin A5: left sensor 
+const int pinL_Sensor = A5;      //pin A5: left sensor //thi  s sensor is on the left side of the arduino
 const int pinB_Sensor = A4;      //pin A4: bumper sensor
-const int pinR_Sensor = A3;      //pin A3: right sensor 
+const int pinR_Sensor = A3;      //pin A3: right sensor //this sensor is on the right side of the arduino
 
-const int pinL_PWM = 9;          //pin D9: left motor speed
+const int pinL_PWM = 9;          //pin D9: left motor speed //the left motor is on the left side of the hbridge
 const int pinL_DIR = 10;         //pin D10: left motor direction
 
-const int pinR_PWM = 11;         //pin D11: right motor speed
+const int pinR_PWM = 11;         //pin D11: right motor speed //the right motor is on the right side of the hbridge
 const int pinR_DIR = 12;         //pin D12: right motor direction
 
 //define variables to be used in script
@@ -97,17 +93,17 @@ void loop() {
       }
     
     if ( leftSensor && !rightSensor ) {
-        analogWrite(pinL_PWM, ???);
-        analogWrite(pinR_PWM, ???);
-        digitalWrite(pinL_DIR, ???);
-        digitalWrite(pinR_DIR, ???);  
+        analogWrite(pinL_PWM, 200);//200
+        analogWrite(pinR_PWM, 200);//200
+        digitalWrite(pinL_DIR, 1);//1
+        digitalWrite(pinR_DIR, 0);  //0
       }
     
     if ( leftSensor && rightSensor ) {
-        analogWrite(pinL_PWM, ???);
-        analogWrite(pinR_PWM, ???);
-        digitalWrite(pinL_DIR, ???);
-        digitalWrite(pinR_DIR, ???);  
+        analogWrite(pinL_PWM, 200);//200
+        analogWrite(pinR_PWM, 200);//200
+        digitalWrite(pinL_DIR, 1);//1
+        digitalWrite(pinR_DIR, 1);  //1
       }
   }
 }
