@@ -81,10 +81,10 @@ void loop() {
   // car is tracking on the white line // 1 on black 0 on white
   else if ( bumperSensor && countBumper == 1) 
   { 
-    if ( !leftSensor && !rightSensor ) {
+    if ( !leftSensor && !rightSensor ) { //both sensors see white
         analogWrite(pinL_PWM, 200);//200
         analogWrite(pinR_PWM, 200);//200
-        digitalWrite(pinL_DIR, 0);//0 
+        digitalWrite(pinL_DIR, 0);//0 //this is going to turn LEFT 
         digitalWrite(pinR_DIR, 1);//1
       }
     
